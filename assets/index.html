@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
+<style>
+:root{--ink:#221b22;--mute:#776d76;--line:#e8e2e7;--bg:#faf8fa;--brand:#5b2a55;--good:#1c7a4a;--bad:#b3362b}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.4 sans-serif;color:var(--ink);background:var(--bg);padding-bottom:140px}
+header{background:var(--brand);color:#fff;padding:14px 16px;font-size:19px;font-weight:bold}
+main{padding:12px}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid var(--line)}
+nav button{flex:1;border:0;background:none;padding:15px 2px;font-size:13px;color:var(--mute)}
+nav button.on{color:var(--brand);font-weight:bold;box-shadow:inset 0 3px var(--brand)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.card b{display:block;font-size:19px}
+small,.mute{color:var(--mute);font-size:12px}
+h3{margin:18px 2px 8px;font-size:14px}
+.list{background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.row{display:flex;justify-content:space-between;gap:10px;padding:11px 12px;border-bottom:1px solid var(--line)}
+.row:last-child{border:0}
+.row>div:last-child{text-align:right;white-space:nowrap}
+.row>div:first-child{min-width:0;overflow-wrap:anywhere}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.filters{display:flex;gap:8px;margin-bottom:10px}
+input,select,textarea{width:100%;font:inherit;padding:10px;border:1px solid #cfc6ce;border-radius:8px;background:#fff;color:var(--ink)}
+label{display:block;margin:10px 0 4px;font-size:12px;color:var(--mute)}
+.btn{display:block;width:100%;padding:12px;margin-top:10px;border-radius:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;font:inherit;font-weight:bold}
+.btn.alt{background:#fff;color:var(--brand)}
+.btn.del{background:#fff;color:var(--bad);border-color:var(--bad)}
+.fab{position:fixed;right:16px;bottom:70px;width:auto;padding:14px 20px;border-radius:30px;box-shadow:0 3px 10px #0004}
+.item{display:grid;grid-template-columns:1fr 1fr 32px;gap:6px;margin-bottom:12px}
+.item input:first-child{grid-column:1/-1}
+.item button{border:0;background:none;font-size:22px;color:var(--bad)}
+.empty{padding:24px;text-align:center;color:var(--mute)}
+</style></head><body>
+<header id="title"></header><main id="main"></main>
+<nav id="nav"></nav>
+<script src="app.js"></script>
+</body></html>
